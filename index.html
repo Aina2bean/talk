@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<style src="css/style.css"></style>
+	<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+	<style>
+		body {
+			margin: 0;
+			padding: 0;
+		}
+		.container {
+			height: 100vh;
+		}
+		.chat-area {
+			width: 100%;
+			height: 100%;
+			background-color: #f0f0f0;
+		}
+		.chat-list__me {
+			list-style: none;
+			margin: 0;
+		}
+		.chat-list__me li {
+			width: 300px;
+			margin-bottom: 10px;
+			padding: 15px;
+			box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0.1);
+			background: #f1b5ff;
+			color: #282146;
+		}
+		.chat-list__me {
+  list-style: none;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-item {
+  max-width: 60%;
+  padding: 10px 15px;
+  border-radius: 12px;
+  word-break: break-word;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.chat-item--me {
+  align-self: flex-end;
+  background: #f1b5ff;
+  color: #282146;
+}
+
+.chat-item--bot {
+  align-self: flex-start;
+  background: #ffffff;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+	</style>
+</head>
+<body>
+	<div class="container">
+		<div class="chat-area">
+			<ul class="chat-list__me">
+				<li class="chat-item chat-item--me">test</li>
+				<li class="chat-item chat-item--bot">test</li>
+				<li class="chat-item chat-item--me">test</li>
+			</ul>
+		</div>
+	</div>
+</body>
+<script src="js/script.js"></script>
+
+</html>
